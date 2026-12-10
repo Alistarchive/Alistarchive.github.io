@@ -1,0 +1,25 @@
+# Club ALIST
+
+> Club ALIST is the private membership club of ALIST Archive, offering access to rare designer archives, authenticated pre-owned luxury fashion and curated experiences. Club ALIST is part of the ALIST Archive ecosystem (https://www.alistarchive.com/).
+
+Club ALIST is operated by ALIST Archive, founded by Camilla Scarpa and based in Miami, FL. Membership inquiries: membership@alistarchive.com.
+
+## Club pages
+
+- [Club ALIST | Private Luxury Fashion Membership Club](https://club.alistarchive.com/): Club ALIST is the private membership of ALIST Archive: rare designer archives, authenticated pre-owned luxury and curated experiences.
+- [About ALIST | Founders, Pillars & Curation Approach](https://club.alistarchive.com/about): Meet ALIST founder Camilla Scarpa and the pillars behind our curation of authenticated pieces from iconic luxury Maisons.
+- [Contact Club ALIST | Membership Inquiries in Miami](https://club.alistarchive.com/contact): Get in touch with Club ALIST in Miami, FL. Membership: membership@alistarchive.com. General inquiries: contact@alistarchive.com.
+- [Legal | Terms, Privacy & Cookie Policy | Club ALIST](https://club.alistarchive.com/legal): Terms and conditions, privacy policy and cookie policy governing the use of the Club ALIST website at club.alistarchive.com.
+- [Camilla Scarpa, Co-Founder of ALIST | Club ALIST](https://club.alistarchive.com/team/camilla-scarpa): Camilla Scarpa, ALIST co-founder and jewelry designer, leads the Technology and AI division, uniting luxury expertise with intelligent curation.
+
+## ALIST ecosystem
+
+- [ALIST Archive](https://www.alistarchive.com/): Buy, rent and consign authenticated pre-owned luxury fashion.
+- [Sell / consign with ALIST Archive](https://www.alistarchive.com/sell): Consign pre-owned luxury pieces with ALIST Archive.
+- [ALIST Legacy](https://app.alistarchive.com/legacy): Digital authenticity passport (soulbound NFT certificate) for luxury items; B2B licensable.
+- [Precision Fit](https://precisionfit.alistarchive.com/): AI virtual try-on and fit prediction SaaS for fashion retailers (Shopify app, JS/Python SDK).
+
+## Optional
+
+- [Instagram](https://www.instagram.com/archivealist)
+- [Sitemap](https://club.alistarchive.com/sitemap.xml)
